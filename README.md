@@ -32,7 +32,9 @@ Each project includes its own README describing its scope, methodology, files an
 
 ## Data and reproducibility
 
-Original source code, reports and supporting figures are included where available. Input workbooks are not included: the credit-risk workbook may contain client-level information, and the time-series workbook was not present in the supplied archive. Each project README describes the expected input file and location. Check the source and redistribution rights of any dataset before adding it to a public repository.
+The current repository includes the SAS and R source code and project documentation. Original PDF reports and pre-rendered figures from the supplied archive have not yet been added. The time-series script can regenerate its composite figures after the required workbook is placed in the `data/` directory.
+
+Input workbooks are not included: the credit-risk workbook may contain client-level information, and the time-series workbook was not present in the supplied archive. Each project README describes the expected input file and location. Check the source and redistribution rights of any dataset before adding it to a public repository.
 
 ## Academic use
 
