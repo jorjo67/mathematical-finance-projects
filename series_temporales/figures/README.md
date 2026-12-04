@@ -1,0 +1,1 @@
+The R script writes five composite plots to this directory: fig_X1_completa.png through fig_X5_completa.png. Run the script after adding the required input workbook to data/ to regenerate them. The pre-rendered PNGs from the supplied archive are not included in this GitHub upload yet.
