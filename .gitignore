@@ -1,0 +1,10 @@
+.DS_Store
+.Rhistory
+.RData
+.Rproj.user/
+.ipynb_checkpoints/
+*.log
+
+# Generated SAS outputs
+morosidad/results/*
+!morosidad/results/.gitkeep
