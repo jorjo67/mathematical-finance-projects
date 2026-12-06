@@ -1,1 +1,7 @@
-The original academic report PDF was present in the supplied project archive but is not included in this GitHub upload yet. Add it here only after reviewing its contents and confirming that it is appropriate to publish publicly.
+# Credit Default Analysis Report
+
+The full report is `credit-default-analysis.pdf`.
+
+It is written in Catalan and presents the analysis of the HMEQ mortgage-loan dataset (5,960 observations), including missing-value treatment, logistic regression, supervised machine-learning models, PCA and K-means customer segmentation.
+
+See the [project overview](../README.md) for the methodology and implementation details.
