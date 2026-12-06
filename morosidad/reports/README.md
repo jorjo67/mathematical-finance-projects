@@ -1,1 +1,0 @@
-The original academic report PDF was present in the supplied project archive but is not included in this GitHub upload yet. Add it here only after reviewing its contents and confirming that it is appropriate to publish publicly.
